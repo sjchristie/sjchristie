@@ -1,9 +1,9 @@
 ### Hi, I'm Stephen Christie 👋
-**DevOps, Platform & SRE Engineer** | Brisbane, Australia  
+**Platform Engineer** | Brisbane, Australia  
 *20+ years running mission-critical enterprise production systems—now building declarative, GitOps-driven Kubernetes and cloud-native infrastructure.*
 
 🔗 **Architecture Runbooks & Blog:** [blog.christiehome.work](https://blog.christiehome.work)  
-💼 **Connect:** [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE) · **Status:** Open to DevOps, Platform Engineering & SRE roles
+💼 **Connect:** [LinkedIn](https://www.linkedin.com/in/stephenjchristie · **Status:** Open to DevOps, Platform Engineering & SRE roles
 
 ---
 
